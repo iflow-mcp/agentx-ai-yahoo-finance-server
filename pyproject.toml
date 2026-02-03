@@ -1,5 +1,5 @@
 [project]
-name = "yahoo-finance-server"
+name = "iflow-mcp_agentx-ai_yahoo-finance-server"
 version = "0.1.1"
 description = "Let your AI get comprehensive stock market data from Yahoo Finance including quotes, news, financials, and more."
 readme = "README.md"
